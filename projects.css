@@ -1,0 +1,173 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial;
+
+    color: white;
+
+    min-height: 100vh;
+
+    background-image:
+        linear-gradient(
+            rgba(10,15,30,0.88),
+            rgba(10,15,30,0.88)
+        ),
+        url("background.jpg");
+
+    background-size: cover;
+    background-position: center;
+}
+
+
+/* NAVBAR */
+
+.navbar {
+    height: 70px;
+
+    display: flex;
+    align-items: center;
+
+    padding: 0 50px;
+
+    background: rgba(17,24,39,0.9);
+}
+
+.logo {
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    font-size: 20px;
+}
+
+.logo img {
+    width: 40px;
+    height: 40px;
+
+    border-radius: 8px;
+}
+
+.menu {
+    margin-left: auto;
+
+    display: flex;
+
+    gap: 30px;
+}
+
+.menu a {
+    color: white;
+
+    text-decoration: none;
+}
+
+.menu a:hover {
+    color: #38bdf8;
+}
+
+.login {
+    margin-left: 30px;
+
+    padding: 10px 20px;
+
+    background: #38bdf8;
+
+    color: #111827;
+
+    border-radius: 6px;
+
+    text-decoration: none;
+}
+
+
+/* PAGE */
+
+.page {
+    text-align: center;
+
+    padding: 70px 30px;
+}
+
+.page h1 {
+    font-size: 50px;
+}
+
+.page h1 span {
+    color: #38bdf8;
+}
+
+.page > p {
+    margin-top: 15px;
+
+    color: #ccc;
+}
+
+
+/* PROJECTS */
+
+.projects {
+    display: flex;
+
+    justify-content: center;
+
+    gap: 25px;
+
+    margin-top: 50px;
+
+    flex-wrap: wrap;
+}
+
+
+/* CARD */
+
+.card {
+    width: 280px;
+
+    padding: 30px;
+
+    text-align: left;
+
+    background: rgba(255,255,255,0.1);
+
+    border: 1px solid rgba(255,255,255,0.2);
+
+    border-radius: 15px;
+
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+
+    border-color: #38bdf8;
+}
+
+.icon {
+    font-size: 45px;
+}
+
+.card h2 {
+    margin: 20px 0 10px;
+}
+
+.card p {
+    color: #ccc;
+
+    line-height: 1.5;
+}
+
+.card a {
+    display: inline-block;
+
+    margin-top: 20px;
+
+    color: #38bdf8;
+
+    text-decoration: none;
+}

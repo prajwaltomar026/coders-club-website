@@ -1,0 +1,251 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial;
+    color: white;
+
+    background-image:
+        linear-gradient(
+            rgba(10,15,30,0.85),
+            rgba(10,15,30,0.85)
+        ),
+        url("background.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+
+    min-height: 100vh;
+}
+
+
+/* NAVBAR */
+
+.navbar {
+    height: 70px;
+
+    display: flex;
+    align-items: center;
+
+    padding: 0 50px;
+
+    background: rgba(17,24,39,0.9);
+}
+
+
+/* LOGO */
+
+.logo {
+    display: flex;
+    align-items: center;
+
+    gap: 10px;
+
+    font-size: 20px;
+}
+
+.logo img {
+    width: 40px;
+    height: 40px;
+
+    border-radius: 8px;
+}
+
+
+/* MENU */
+
+.menu {
+    margin-left: auto;
+
+    display: flex;
+
+    gap: 30px;
+}
+
+.menu a {
+    color: white;
+
+    text-decoration: none;
+}
+
+.menu a:hover {
+    color: #38bdf8;
+}
+
+
+/* LOGIN */
+
+.login {
+    margin-left: 30px;
+
+    padding: 10px 20px;
+
+    background: #38bdf8;
+
+    color: #111827;
+
+    border-radius: 6px;
+
+    text-decoration: none;
+
+    font-weight: bold;
+}
+
+
+/* HERO */
+
+.hero {
+    min-height: 550px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 100px;
+
+    padding: 60px;
+}
+
+
+/* HERO TEXT */
+
+.hero-text {
+    max-width: 550px;
+}
+
+.small {
+    color: #38bdf8;
+
+    letter-spacing: 3px;
+}
+
+.hero h1 {
+    font-size: 65px;
+
+    margin: 15px 0;
+}
+
+.hero h1 span {
+    color: #38bdf8;
+}
+
+.hero-text > p {
+    color: #d1d5db;
+
+    font-size: 18px;
+
+    line-height: 1.6;
+}
+
+
+/* BUTTON */
+
+.button {
+    display: inline-block;
+
+    margin-top: 25px;
+
+    padding: 13px 25px;
+
+    background: #38bdf8;
+
+    color: #111827;
+
+    text-decoration: none;
+
+    border-radius: 7px;
+
+    font-weight: bold;
+}
+
+
+/* CODE CARD */
+
+.code-card {
+    width: 300px;
+
+    padding: 30px;
+
+    background: rgba(255,255,255,0.1);
+
+    border: 1px solid rgba(255,255,255,0.2);
+
+    border-radius: 15px;
+
+    backdrop-filter: blur(10px);
+
+    box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+}
+
+.code-card p {
+    color: #38bdf8;
+}
+
+.code-card h3 {
+    margin: 20px 0;
+}
+
+.code {
+    line-height: 2;
+    color: #ddd !important;
+}
+
+
+/* SKILLS */
+
+.skills {
+    text-align: center;
+
+    padding: 40px;
+}
+
+.skills h2 {
+    margin-bottom: 25px;
+}
+
+.skill-box {
+    display: flex;
+
+    justify-content: center;
+
+    gap: 20px;
+}
+
+.skill-box div {
+    padding: 18px 30px;
+
+    background: rgba(255,255,255,0.1);
+
+    border-radius: 10px;
+}
+
+
+/* MOBILE */
+
+@media(max-width:800px) {
+
+    .menu {
+        display: none;
+    }
+
+    .hero {
+        flex-direction: column;
+
+        gap: 40px;
+
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 45px;
+    }
+
+    .skill-box {
+        flex-direction: column;
+    }
+}
